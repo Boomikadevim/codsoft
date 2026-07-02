@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sophia Williams | Portfolio</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif
+}
+html{
+    scroll-behavior:smooth
+}
+body{
+    background:linear-gradient(135deg,#071330,#0a4dbf,#021024);
+    color:#fff
+}
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    padding:15px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    z-index:1000
+}
+nav a{
+    color:#fff;text-decoration:none;padding:10px 18px;border-radius:25px;border:1px solid rgba(255,255,255,.2)}
+section{min-height:100vh;padding:110px 8%;display:flex;align-items:center;justify-content:center}
+.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(15px);padding:35px;border-radius:25px;max-width:1100px;width:100%}
+.hero{text-align:center}
+.hero h1{font-size:4rem}
+.hero p{margin-top:15px;font-size:1.2rem}
+.btn{display:inline-block;margin-top:20px;padding:12px 24px;background:#2196f3;color:#fff;border-radius:30px;text-decoration:none}
+.skills,.stats{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
+.skill,.stat{padding:12px 20px;background:white;color:#000;border-radius:30px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.08);padding:20px;border-radius:20px;transition:.4s}
+.card:hover{transform:translateY(-8px)}
+h2{text-align:center;margin-bottom:25px}
+footer{text-align:center;padding:30px}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="glass hero">
+<h1>Sophia Williams</h1>
+<p>Full Stack Developer • UI/UX Designer • Software Engineer</p>
+<a href="#projects" class="btn">View Projects</a>
+<br><br>
+<div class="stats">
+<div class="stat">20+ Projects</div>
+<div class="stat">15 Certifications</div>
+<div class="stat">25+ Skills</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="glass">
+<h2>About Me</h2>
+<p>I am a passionate Full Stack Developer and UI/UX Designer with expertise in building modern web applications and digital experiences. I enjoy transforming ideas into innovative software solutions through clean code and creative design.</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="glass">
+<h2>Professional Skills</h2>
+<div class="skills">
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React.js</div>
+<div class="skill">Node.js</div>
+<div class="skill">Express.js</div>
+<div class="skill">MongoDB</div>
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">SQL</div>
+<div class="skill">GitHub</div>
+<div class="skill">Figma</div>
+<div class="skill">UI/UX</div>
+<div class="skill">Cloud</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Leadership</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="glass">
+<h2>Featured Projects</h2>
+<div class="grid">
+<div class="card"><h3>Smart Healthcare System</h3><p>Modern healthcare management platform.</p></div>
+<div class="card"><h3>AI Sign Language Recognition</h3><p>Machine learning powered gesture recognition.</p></div>
+<div class="card"><h3>E-Commerce Platform</h3><p>Responsive online shopping application.</p></div>
+<div class="card"><h3>Task Management Dashboard</h3><p>Productivity and collaboration platform.</p></div>
+<div class="card"><h3>Food Ordering App</h3><p>Interactive restaurant ordering solution.</p></div>
+<div class="card"><h3>Portfolio Management System</h3><p>Professional portfolio management portal.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="glass">
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card">Full Stack Web Development</div>
+<div class="card">Python Programming</div>
+<div class="card">MongoDB Fundamentals</div>
+<div class="card">UI/UX Design</div>
+<div class="card">Machine Learning Foundations</div>
+<div class="card">Cloud Computing Essentials</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="glass">
+<h2>Contact</h2>
+<p style="text-align:center">Email: sophia@example.com</p>
+<p style="text-align:center">LinkedIn: linkedin.com/in/sophiawilliams</p>
+</div>
+</section>
+
+<footer>© 2026 Sophia Williams. All Rights Reserved.</footer>
+
+</body>
+</html>
